@@ -1,5 +1,10 @@
 # YallaKora Match Details Web Scraper
 
+[![Live Streamlit Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://yallakora-match-scraper-yd3s3lid4e2zqz3yqpg5mr.streamlit.app/)
+
+> **Try it live:** https://yallakora-match-scraper-yd3s3lid4e2zqz3yqpg5mr.streamlit.app/
+
+
 This Python script scrapes match details from YallaKora based on a user-specified date. It extracts data such as team names, scores, match times, and championship titles, and exports the data into a CSV file. The script uses the requests library to fetch web pages, BeautifulSoup from the bs4 library for parsing HTML, and csv for writing the scraped data into a CSV file.
 
 ## Features
